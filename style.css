@@ -3,7 +3,6 @@
 }
 
 html {
-    /* Umožní snadnější práci s paddingem a borderem */
     box-sizing: border-box;
 }
 
@@ -31,13 +30,12 @@ body {
 
 .menu-brown-div {
     min-height: 120vh;
-    background-color: rgba(100, 30, 0, 0.3);
+    background-color: rgba(100, 30, 0, 0.5);
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
     padding: 20px;
-    /* aby obsah nebyl přilepený ke krajům */
     box-sizing: border-box;
 }
 
@@ -60,7 +58,7 @@ body {
 .navigation-title {
     margin: 4vw;
     color: white;
-    font-size: clamp(20px, 3vw, 30px);
+    font-size: clamp(15px, 3vw, 30px);
 }
 
 .navigation-div ul {
@@ -113,11 +111,11 @@ body {
 
 .introduction {
     display: flex;
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     background-color: #471c07;
     align-items: flex-start;
     justify-content: space-evenly;
-    gap: 80px;
+    gap: clamp(30px, 5vw, 120px);
     padding: 5vw;
     text-align: center;
 }
@@ -128,7 +126,6 @@ body {
     display: flex;
     flex-direction: column;
     gap: 2vw;
-    background-color: red;
 }
 
 .text h2,
@@ -145,7 +142,7 @@ body {
 }
 
 h2 {
-    font-size: clamp(50px, 7vw, 110px);
+    font-size: clamp(70px, 7vw, 110px);
     font-weight: normal;
     margin: 0;
 }
@@ -228,7 +225,7 @@ h2 {
     display: flex;
     flex-direction: column;
     background-color: var(--primary-background);
-    margin: 0;
+    padding-top: 6vw;
     padding-bottom: 5vw;
 }
 
@@ -239,7 +236,7 @@ h2 {
     margin-top: 5vw;
     padding: 0 5%;
     color: white;
-    align-items: stretch;
+    align-items: auto;
 }
 
 .offers-divs div {
@@ -293,16 +290,18 @@ h2 {
     align-items: center;
     color: white;
     text-align: center;
+    padding-top: 6vw;
 }
 
 .reservation-form-container {
     width: 80%;
     margin: 0 auto;
 }
-.reserv-form{
+
+.reserv-form {
     display: flex;
     flex-wrap: wrap;
-    gap: clamp(20px, 4vw, 50px);
+    gap: clamp(20px, 6vw, 150px);
     justify-content: center;
     margin-top: clamp(40px, 8vw, 100px);
 }
@@ -313,7 +312,7 @@ h2 {
 }
 
 .form-group {
-    flex: 1 1 480px; 
+    flex: 1 1 35%;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -326,14 +325,17 @@ h2 {
     flex: 0 0 clamp(120px, 14vw, 180px);
     text-align: right;
     font-size: clamp(22px, 2vw, 40px);
+    font-weight: bold;
     white-space: nowrap;
 }
 
 .form-group input {
-    flex: 1 1 auto;
+    flex: 1;
     min-width: 140px;
     max-width: 300px;
     height: clamp(36px, 4vw, 44px);
+    border-radius: 1vw;
+    padding-left: 1vw;
 }
 
 .form-group input:hover {
@@ -342,11 +344,12 @@ h2 {
 
 .submit-button {
     flex: 1 1 100%;
-    width: clamp(240px, 40vw, 420px);
-    height: clamp(56px, 8vw, 90px);
+    width: clamp(120px, 20vw, 420px);
+    height: clamp(80px, 8vw, 180px);
     margin: clamp(20px, 4vw, 40px) auto 0;
-    font-size: clamp(18px, 3vw, 32px);
+    font-size: clamp(20px, 2.5vw, 72px);
     font-family: "Libre Baskerville", serif;
+    font-weight: bold;
     border: none;
     background-color: #b5674e;
     border-radius: 15px;
@@ -364,8 +367,8 @@ h2 {
 
 .event-section {
     background-color: var(--primary-background);
-    height: 140vh;
-    padding-top: 10px;
+    padding: clamp(40px, 3vw, 120px) 5vw;
+    padding-top: 6vw;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -375,17 +378,15 @@ h2 {
 
 .events {
     width: 100%;
-    height: 30vh;
     display: flex;
     justify-content: center;
-    gap: 60px;
-    margin-top: 30px;
-
+    gap: clamp(30px, 4vw, 80px);
+    flex-wrap: nowrap;
 }
 
 .event {
-    width: 25%;
-    min-height: 95vh;
+    flex: 0 0 clamp(200px, 30vw, 360px);
+    margin-top: 6vw;
     background-color: #905b4a;
     border-radius: 30px;
     display: flex;
@@ -393,25 +394,25 @@ h2 {
     align-items: center;
     font-family: "Open Sans", sans-serif;
     text-align: center;
-    justify-content: space-between;
+
 }
 
 .event h3 {
     width: 80%;
-    font-size: 40px;
+    font-size: clamp(22px, 2.4vw, 32px);
     font-weight: bold;
     margin-bottom: 25px;
 }
 
 .event-description {
     width: 60%;
-    font-size: 30px;
+    font-size: clamp(20px, 3vw, 30px);
     margin-top: 10px;
 }
 
 .event-date {
     font-size: 30px;
-    margin-bottom: 30px;
+    margin-bottom: 2vw;
     margin-top: auto;
 }
 
@@ -445,11 +446,15 @@ h2 {
 
 .galery-section {
     background-color: var(--primary-background);
-    padding-top: 80px;
-    height: 310vh;
+    padding: clamp(60px, 6vw, 120px) 0;
     display: flex;
     flex-direction: column;
     align-items: center;
+}
+
+.galery-section .text {
+    align-items: center;
+    text-align: center;
 }
 
 .galery {
@@ -494,13 +499,13 @@ h2 {
 }
 
 .galery-section button {
-    width: 40%;
-    height: 15vh;
-    margin-top: 80px;
-    border-radius: 30px;
+    width: clamp(280px, 40vw, 820px);
+    height: clamp(60px, 8vw, 120px);
+    margin-top: clamp(40px, 6vw, 80px);
+    border-radius: clamp(12px, 2vw, 30px);
     background-color: #7d4d3b;
     color: white;
-    font-size: 40px;
+    font-size: clamp(20px, 2.5vw, 36px);
     font-family: "Libre Baskerville", serif;
     border: none;
 }
@@ -513,19 +518,55 @@ h2 {
 
 
 
-
-
-
-
-.event-section {
-    display: none;
-}
-
-.galery-section {
-    display: none;
-}
-
 @media (max-width: 1200px) {
+    .navigation-div ul {
+        display: none;
+    }
+
+    .hamburger {
+        display: block;
+        font-size: clamp(30px, 5vw, 45px);
+        z-index: 1001;
+    }
+
+    .nav-links.active {
+        display: flex;
+        flex-direction: column;
+        position: fixed;
+        top: 10vh;
+        left: 0;
+        width: 100%;
+        height: auto;
+        max-height: 85vh;
+        background-color: #993711;
+        justify-content: center;
+        align-items: center;
+        gap: clamp(20px, 3vh, 50px);
+        margin: 0;
+        padding: 0;
+        z-index: 1000;
+        list-style: none;
+    }
+
+    .nav-links.active li {
+        font-size: clamp(25px, 4vw, 60px);
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links.active li a {
+        display: block;
+        width: 100%;
+        padding: clamp(5px, 3vh, 20px) 0;
+    }
+
+    .introduction {
+        flex-wrap: wrap;
+    }
+
+
+
+
     .offers-divs {
         flex-direction: column;
         align-items: center;
@@ -549,60 +590,306 @@ h2 {
         font-weight: bold;
         text-align: center;
     }
+
+    .form-group {
+        flex: 0 0 100%;
+        justify-content: center;
+    }
+
+    .form-group input {
+        max-width: 260px;
+    }
+
+    .galery {
+        display: flex;
+        flex-direction: column;
+        gap: clamp(20px, 4vw, 40px);
+        width: 90%;
+        align-items: center;
+    }
+
+
+    .gimg-1,
+    .gimg-2,
+    .gimg-3,
+    .gimg-4,
+    .gimg-5 {
+        grid-area: unset;
+    }
+
+    .galery-img {
+        width: 80%;
+        height: auto;
+        object-fit: contain;
+        aspect-ratio: auto;
+    }
+
+}
+
+@media (max-width: 1024px) {
+    .events {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .event {
+        flex: none;
+        width: 100%;
+        max-width: 420px;
+    }
 }
 
 /*----------------------------------------------------------*/
 
 @media (max-width: 400px) {
+    .hamburger {
+        font-size: clamp(0px, 8vw, 45px);
+        margin-right: 1vw;
+    }
+
+    .navigation-title {
+        margin: 1vw;
+        font-size: clamp(0px, 5vw, 30px);
+    }
 
     .title-container {
         letter-spacing: 2px;
         word-spacing: 2px;
-        gap: 5px;
+        gap: 5vw;
+        margin-bottom: clamp(250px, 4vw, 80px);
     }
 
     .title {
-        font-size: 10vw;
+        font-size: clamp(0px, 15vw, 300px);
     }
 
     .red-title {
-        font-size: 18vw;
+        font-size: clamp(0px, 30vw, 400px);
     }
 
+    .text p {
+        font-size: clamp(0px, 4vw, 33px);
+    }
+
+    h2 {
+        font-size: clamp(0px, 12vw, 110px);
+    }
 
     .introduction {
-        display: none;
+        gap: clamp(0px, 3vw, 30px)
     }
 
-    .contact-1 {
-        display: none;
+    .image1 {
+        max-width: 300px;
     }
 
+    .contact-column h3 {
+        font-size: clamp(0px, 6vw, 45px);
+        margin: 0;
+    }
+
+    .contact-column p {
+        font-size: clamp(0px, 4vw, 35px);
+        margin: 0;
+        line-height: 1.5;
+    }
+
+    .contact-font p {
+        font-family: "Open Sans", sans-serif;
+        font-size: clamp(0px, 3vw, 25px);
+    }
+
+    .social-icons {
+        display: flex;
+        gap: clamp(0px, 7vw, 80px);
+        align-items: center;
+        justify-content: flex-start;
+        margin-top: 2vw;
+    }
+
+    .social-icons img {
+        width: clamp(0px, 9vw, 70px);
+        height: auto;
+    }
+
+    .contact-1,
     .contact-2 {
-        display: none;
+        gap: 10vw;
     }
 
-    .offer {
-        display: none;
+    .offers-divs {
+        gap: clamp(0px, 4vw, 130px);
+        align-items: center;
+    }
+
+    .offers-divs div {
+        flex: none;
+        width: 90%;
+        height: auto;
+        min-width: 0;
+        border-radius: clamp(10px, 7vw, 50px);
+    }
+
+    .offers-divs ul {
+        width: 90%;
+        font-size: clamp(0px, 6vw, 35px);
+        gap: clamp(0px, 6vw, 180px);
+    }
+
+    .offers-divs h3 {
+        font-size: clamp(0px, 10vw, 85px);
     }
 
     .reservation {
-        display: none;
+        width: 100%;
+        background-color: var(--primary-background);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        color: white;
+        text-align: center;
+        padding-top: 6vw;
+    }
+
+    .reservation-form-container {
+        width: 90%;
+        margin: 0 auto;
+    }
+
+    .reserv-form {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: clamp(0px, 6vw, 150px);
+        margin-top: clamp(0px, 8vw, 100px);
+    }
+
+
+    .form-group {
+        width: 80%;
+        margin: 0 auto;
+        gap: clamp(0px, 2vw, 20px);
+        max-width: 400px;
+    }
+
+    .form-group label {
+        flex: 0 0 clamp(120px, 14vw, 180px);
+        text-align: right;
+        font-size: clamp(0px, 6vw, 40px);
+        font-weight: bold;
+        white-space: nowrap;
+    }
+
+    .form-group input {
+        min-width: 0;
+        height: clamp(0px, 10vw, 54px);
+        border-radius: 1vw;
+        padding-left: 1vw;
+    }
+
+    .form-group input:hover {
+        background-color: rgb(196, 196, 196);
+    }
+
+    .submit-button {
+        flex: 1 1 100%;
+        width: clamp(0px, 50vw, 420px);
+        height: clamp(0px, 15vw, 180px);
+        margin: clamp(0px, 4vw, 40px) auto 0;
+        font-size: clamp(0px, 5vw, 72px);
+        border-radius: clamp(10px, 2vw, 15px);
+    }
+
+
+    .option-2 {
+        font-size: clamp(0px, 4vw, 40px);
     }
 
     .event-section {
-        display: none;
+        padding: clamp(0px, 3vw, 120px) 5vw;
     }
 
-    .galery-section {
-        display: none;
+    .events {
+        gap: clamp(0px, 4vw, 80px);
+    }
+
+    .event {
+        flex: 0 0 clamp(0px, 40vw, 360px);
+        border-radius: clamp(10px, 6vw, 100px);
+    }
+
+    .event h3 {
+        font-size: clamp(0px, 7vw, 32px);
+        margin-bottom: clamp(0px, 3vw, 15px);
+    }
+
+    .event-description {
+        font-size: clamp(0px, 5vw, 30px);
+        margin-top: clamp(0px, 3vw, 10px);
+    }
+
+    .event-date {
+        font-size: clamp(0px, 5vw, 50px);
+        margin-bottom: 5%;
+    }
+
+    .event-img {
+        width: 70%;
+        height: clamp(0px, 40vw, 300px);
+        margin-top: clamp(3px, 3vw, 20px);
+    }
+
+    .galery-section button {
+        width: clamp(0px, 60vw, 820px);
+        height: clamp(20px, 15vw, 120px);
+        margin-top: clamp(0px, 6vw, 80px);
+        border-radius: clamp(0px, 2vw, 30px);
+        font-size: clamp(0px, 5vw, 36px);
+    }
+
+    .galery {
+        gap: clamp(0px, 4vw, 40px);
+        margin-top: clamp(0px, 6vw, 30px);
     }
 
 
 
+}
 
+@media (max-width: 350px) {
+    .menu-div-background {
+        min-height: 20vh;
+    }
 
+    .menu-brown-div {
+        min-height: 20vh;
+    }
 
+    .title-container {
+        margin-bottom: 180px;
+        padding-top: 60%;
+    }
 
+    .form-group {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .form-group label {
+        flex: none;
+        text-align: center;
+    }
+
+    .form-group input {
+        width: 100%;
+        max-width: 100%;
+        height: 50px;
+        font-size: clamp(0px, 6vw, 80px);
+    }
+
+    .reservation-form-container {
+        margin: 0;
+    }
 
 }

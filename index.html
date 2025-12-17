@@ -17,15 +17,21 @@
                 <p>KAVÁRNA NA ROHU</p>
             </div>
 
-            <ul>
-                <li><a href="#Menu">Menu</a></li>
-                <li><a href="#Nabidka">Nabídka</a></li>
-                <li><a href="#Rezervace">Rezervace</a></li>
-                <li><a href="#Akce">Akce</a></li>
-                <li><a href="#Galerie">Galerie</a></li>
+            <ul class="nav-links">
+                <li><a href="#Menu" onclick="toggleMenu()">Menu</a></li>
+                <li><a href="#Nabidka" onclick="toggleMenu()">Nabídka</a></li>
+                <li><a href="#Rezervace" onclick="toggleMenu()">Rezervace</a></li>
+                <li><a href="#Akce" onclick="toggleMenu()">Akce</a></li>
+                <li><a href="#Galerie" onclick="toggleMenu()">Galerie</a></li>
             </ul>
 
-            <span class="hamburger">☰</span>
+            <span class="hamburger" onclick="toggleMenu()">☰</span>
+
+            <script>
+                function toggleMenu() {
+                    document.querySelector('.nav-links').classList.toggle('active');
+                }
+            </script>
         </div>
         <div class="menu-div-background" id="Menu">
             <div class="menu-brown-div">
